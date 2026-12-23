@@ -1,4 +1,3 @@
-[README.md](https://github.com/user-attachments/files/36748241/README.1.md)
 # 🏙️ Gurgaon Real Estate Analysis Using Python
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
